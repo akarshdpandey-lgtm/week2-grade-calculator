@@ -1,0 +1,59 @@
+============================================================
+              STUDENT GRADE CALCULATOR
+                    Welcome Akarsh!
+============================================================
+
+Enter number of students: 3
+
+===================================
+              STUDENT 1
+===================================
+Student name: John Smith
+Enter marks between 0 and 100:
+Math: 85
+Science: 92
+English: 88
+
+===================================
+              STUDENT 2
+===================================
+Student name: Sarah Johnson
+Enter marks between 0 and 100:
+Math: 78
+Science: 81
+English: 85
+
+===================================
+              STUDENT 3
+===================================
+Student name: Akarsh Pandey
+Enter marks between 0 and 100:
+Math: 95
+Science: 89
+English: 91
+
+===============================================================================================
+                              RESULTS SUMMARY
+===============================================================================================
+No.  Name                    Math   Science   English   Average   Grade   Comment
+-----------------------------------------------------------------------------------------------
+1    John Smith              85.0      92.0      88.0      88.3       B   Very Good! You're doing well.
+2    Sarah Johnson           78.0      81.0      85.0      81.3       B   Very Good! You're doing well.
+3    Akarsh Pandey           95.0      89.0      91.0      91.7       A   Excellent! Keep up the great work!
+
+============================================================
+                    CLASS STATISTICS
+============================================================
+Total Students  : 3
+Class Average   : 87.1
+Highest Average : 91.7 (Akarsh Pandey)
+Lowest Average  : 81.3 (Sarah Johnson)
+============================================================
+
+==================================================
+                      MENU
+==================================================
+1. Search Student
+2. Save Results to File
+3. Exit
+==================================================
